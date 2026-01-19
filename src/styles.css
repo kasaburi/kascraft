@@ -1,0 +1,113 @@
+/* You can add global styles to this file, and also import other style files */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Josefin Sans", sans-serif;
+   
+}
+
+body {
+  background: white;
+  transition: background 0.3s ease, color 0.3s ease;
+
+}
+
+
+body.dark-mode {
+  background: black !important;
+  color: #000000;
+}
+
+.card {
+  background: #fff7f7;
+  color: inherit;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  border: 12px solid gold;
+}
+body.dark-mode .card {
+  background: rgb(4, 4, 4);
+}
+
+body.dark-mode .conteiner2{
+  background: white;
+  box-shadow: 0 4px 10px rgba(225, 223, 223, 0.223);
+  color: black !important;
+}
+body.dark-mode .projects-text{
+  color: black !important;
+}
+
+body.dark-mode .all{
+    color: white;
+    background: white;
+    box-shadow: 0 4px 10px rgba(225, 223, 223, 0.223);
+}
+
+
+body.dark-mode .border{
+ padding-left: 20px;
+   color: black;
+   border-radius: 13px;
+   
+}
+body.dark-mode main{
+  background-color: #000000;
+}
+
+body.dark-mode .shoping{
+    background: rgba(0, 0, 0, 0.693);
+    color: black;
+    background: white;
+    box-shadow: 0 4px 10px rgba(225, 223, 223, 0.223);
+}
+
+body.dark-mode .hotel{
+ 
+    color: black;
+    background:white!important;
+    box-shadow: 0 4px 10px rgba(225, 223, 223, 0.223);
+}
+
+body.dark-mode .header{
+    background: lab(97.6% 1.67 0.58) !important;
+    color: black;
+}
+
+
+  body.dark-mode .eng:hover{
+  background-color: #908f8532;
+  color: white;
+}
+
+
+  body.dark-mode .ka:hover{
+  background-color: #908f8532;
+  color: white;
+}
+
+body.dark-mode  .proect{
+background:rgba(0, 0, 0, 0.874);
+  color: white;
+  border: none;
+
+}
+
+@media screen  and (max-width: 500px){
+  body.dark-mode  .inbox{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  height: 7vh;
+    background: lab(97.6% 1.67 0.58) !important;
+  
+  
+}
+
+  body.dark-mode  .burger{
+    color: rgb(241, 237, 228);
+    font-size: 40px;
+  }
+}
